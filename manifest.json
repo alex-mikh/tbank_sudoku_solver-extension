@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "SUDOKU FINAL",
+  "version": "1.0",
+  "description": "Решает судоку на сайте Т-Банка",
+  "permissions": ["scripting", "activeTab"],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "host_permissions": ["https://sudoku.tbank.ru/ *"]
+
+}
